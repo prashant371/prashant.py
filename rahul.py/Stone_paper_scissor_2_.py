@@ -1,7 +1,6 @@
 import random
 print("You have 5 rounds\n")
 c,u,d=0,0,0
-
 def check(comp , player):    
      if (comp == player):
         return 0
@@ -13,10 +12,7 @@ def check(comp , player):
         return -1
      else:
         return 1
-    
-
-for i in range(1,6):
-    
+for i in range(1,6):    
     print(F"Round : {i}\n")
     comp = random.randint(1,3)
     player = int(input("Enter your choice : \n1> for snake\n2> for water \n3> for gun \n"))
@@ -33,7 +29,6 @@ for i in range(1,6):
        u += 1
     else:
        None
-
 if (u >c):
    print(F"\n Your score is:{u}\n Computer score is:{c}\n Draw matches{d} \n.\n Finally you won")
 elif (u==c):
